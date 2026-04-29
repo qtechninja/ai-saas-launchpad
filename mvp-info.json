@@ -1,0 +1,19 @@
+{
+  "name": "AI SaaS Launchpad",
+  "slug": "ai-saas-launchpad",
+  "created_at": "2026-04-29T14:31:33.670Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://ai-saas-launchpad-web.onrender.com",
+    "backend_prod": "https://ai-saas-launchpad-api.onrender.com"
+  },
+  "status": "scaffolded"
+}

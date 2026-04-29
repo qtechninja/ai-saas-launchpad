@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: ai-saas-launchpad-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        value: https://ai-saas-launchpad-web.onrender.com
+
+  - type: web
+    name: ai-saas-launchpad-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://ai-saas-launchpad-api.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
